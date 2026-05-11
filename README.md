@@ -1,6 +1,6 @@
 <h2>Soy Rodry-x</h2>
 
-![baner](image\Rodry-x.png)
+![baner](Rodry-x.png)
 
 ### 👨🏻‍💻 &nbsp;Sobre mí
 
@@ -9,7 +9,7 @@
 🌱 &nbsp;Estoy aprendiendo sobre Inteligencia Artificial, Machine Learningn Diseño de Sistemas y Arquitectura en la Nube.\
 ✍️ &nbsp;En mi tiempo libre me dedico a buscar novedades del mundo de la programación.\
 
-
+<img alt="Night Coding" src="image\hornet.gif" align="right"/>
 
 ### 🛠 &nbsp;Competencias
 
@@ -36,6 +36,3 @@
 ![Flask](https://img.shields.io/badge/-Flask-05122A?style=flat&logo=flask)&nbsp;
 ![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)
 ![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=C&logoColor=A8B9CC)&nbsp;
-
-### &nbsp; Psdt: Un grandisioso juego el hollow knight 10/10
-<img alt="Night Coding" src="image\hornet.gif" align="right"/>
