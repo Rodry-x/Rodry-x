@@ -38,4 +38,4 @@
 ![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=C&logoColor=A8B9CC)&nbsp;
 
 ### &nbsp; Psdt: Un grandisioso juego el hollow knight 10/10
-<img alt="Night Coding" src="image\hornet.gif" align="center"/>
+<img alt="Night Coding" src="image\hornet.gif" align="right"/>
