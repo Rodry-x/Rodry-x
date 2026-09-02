@@ -1,13 +1,11 @@
 <h2>Soy Rodry-x</h2>
 
-![baner](Rodry-x.png)
-
 ### 👨🏻‍💻 &nbsp;Sobre mí
 
 💡 &nbsp;Me gusta explorar nuevas tecnologías.\
 🎓 &nbsp;Actualmente estudio la carrera de Ingenieria de Sistemas Computacionales en la Universidad Privada Del Norte.\
 🌱 &nbsp;Estoy aprendiendo sobre Inteligencia Artificial, Machine Learningn Diseño de Sistemas y Arquitectura en la Nube.\
-✍️ &nbsp;En mi tiempo libre me dedico a buscar novedades del mundo de la programación.\
+✍️ &nbsp;En mi tiempo libre me dedico a buscar novedades del mundo de la programación.
 
 <img alt="Night Coding" src="image\hornet.gif" align="right"/>
 
